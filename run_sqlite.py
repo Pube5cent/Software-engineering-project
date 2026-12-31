@@ -5,7 +5,8 @@ from pathlib import Path
 import main
 
 HERE = Path(__file__).parent
-DB = HERE / "revision.db"
+DB = HERE / "user_data" / "revision.db"
+DB.parent.mkdir(exist_ok=True)
 
 def connect():
     con = sqlite3.connect(DB)
